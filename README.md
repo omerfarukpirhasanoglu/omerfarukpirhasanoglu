@@ -1,5 +1,4 @@
-## Hi I'm Ömer.
-I combine the data-understanding power of deep learning with the contextual interpretation capabilities of LLMs.
+## DEEP LEARNING · AGENTIC AI · LOCAL LLM · INFERENCE OPTIMIZATION
 
 My Website: [pirhasanoglu.com](https://pirhasanoglu.com)
 
